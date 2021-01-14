@@ -1,4 +1,4 @@
-# Welcome to the kinnara-declutter wiki! #
+# Welcome to the kinnara-commons-declutter wiki! #
 
 ## Declutter ##
 
@@ -12,7 +12,7 @@ class Yourclass implements com.kinnarastudio.declutter.Declutter {
     public yourMethod() {
         Collection<String> myStringCollection = ...
         
-        myStringCollection.forEach(throwableConsumer(s -> {
+        myStringCollection.forEach(tryConsumer(s -> {
              // some code that throws exceptions
         });
     }
