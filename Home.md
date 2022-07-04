@@ -39,5 +39,13 @@ class Yourclass implements com.kinnarastudio.declutter.Declutter {
 
 Implementation of `java.util.stream.Collector` for `org.json.JSONObject` and `org.json.JSONArray`
 
+#### Class JSONStream
 
+##### JSONStream.of
+
+Create stream object based on `org.json.JSONObject` and `org.json.JSONArray`
+
+##### JSONStream.flatten
+
+Flatten deep `org.json.JSONObject` or `org.json.JSONArray` structure into simplified `com.kinnarastudio.commons.jsonstream.JSONObjectEntry` structure with _path_ as entry's key
 
