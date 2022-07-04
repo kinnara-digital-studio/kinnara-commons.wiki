@@ -19,16 +19,25 @@ class Yourclass implements com.kinnarastudio.declutter.Declutter {
 }
 ```
 
-### Functional Interfaces ###
+### Functional Interfaces
 
-#### Throwable BiConsumer ####
+#### Throwable BiConsumer
 
-#### Throwable BiFunction ####
+#### Throwable BiFunction
 
-#### Throwable Consumer ####
+#### Throwable Consumer
 
-#### Throwable Function ####
+#### Throwable Function
 
-#### Throwable Predicate ####
+#### Throwable Predicate
 
-#### Throwable Supplier ####
+#### Throwable Supplier
+
+### JSON Stream
+
+#### Class JSONCollectors
+
+Implementation of `java.util.stream.Collector` for `org.json.JSONObject` and `org.json.JSONArray`
+
+
+
