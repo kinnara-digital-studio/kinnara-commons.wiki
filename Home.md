@@ -1,4 +1,4 @@
-# Welcome to the kinnara-commons-declutter wiki! #
+# Welcome to the kinnara-commons wiki! #
 
 ## Declutter ##
 
